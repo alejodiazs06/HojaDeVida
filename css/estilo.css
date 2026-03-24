@@ -1,0 +1,81 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    min-height: 100vh;
+    font-family: Inter, Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #0f1a2d, #1b3454);
+    color: #f4f4f4;
+}
+
+.contenedor{
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    grid-template-areas: "sidebar main";
+    min-height: 100vh;
+    gap: 20px;
+    padding: 20px;
+}
+
+/*----COLUMNA IZQUIERDA----*/
+
+.izquierda{
+    grid-area: sidebar;
+    background-color: #a4b7d7;
+    border-radius: 20px;
+    padding: 30px 20px;
+    display: grid;
+    place-items: center;
+    gap: 20px;
+}
+
+.izquierda img{
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.izquierda h1{
+    text-align: center;
+    margin: 0;
+}
+
+.izquierda h2{
+    text-align: center;
+    margin: 0;
+    font-weight: 400;
+}
+
+.izquierda p{
+    width: 100%;
+    text-align: center;
+    margin: 0;
+    word-break: break-word;
+}
+
+/*----COLUMNA DERECHA----*/
+
+.derecha{
+    grid-area: main;
+    display: grid;
+    gap: 15px;
+    background-color: #1b3454;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.derecha .seccion{
+    border-radius: 20px;
+    background-color: #5c7aa3;
+    padding: 20px;
+}
+
+.derecha h1{
+    text-align: center;
+    margin-top: 0;
+}
